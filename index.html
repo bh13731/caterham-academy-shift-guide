@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Caterham Academy 2026 — Shift Point Guide (HORSE HR13)</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">CATERHAM SEVEN ACADEMY · 2026 · HORSE HR13 TURBO</p>
+    <h1>When to shift up — and whether to flat-shift</h1>
+    <p class="lede">A practical, numbers-first guide to extracting every tenth from the Academy car's 1.3 turbo without hurting the gearbox.</p>
+    <p class="meta">130 BHP @ 5700 rpm · 176 Nm @ 5150 rpm · 6500 rpm limiter · 6-speed H-pattern · 2.79 final drive</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section>
+  <h2>TL;DR</h2>
+  <ul class="tldr">
+    <li><strong>Shift at the limiter (~6400–6500 rpm) in every gear.</strong> The HR13 only has ~800 rpm of useful overrun past peak power, and every upshift drops you well below peak power — so you need every rpm.</li>
+    <li><strong>Exception:</strong> 3→4, 4→5, 5→6 land you closest to the power peak; you can shift slightly early (6300–6400) without losing measurable time, useful if a corner is approaching.</li>
+    <li><strong>Do <em>not</em> flat-shift.</strong> This is a road-derived engine, a synchromesh H-box, and a stock clutch — no ignition cut, no dog engagement, no anti-lag. Gains are marginal, the bill if you break a synchro is not.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>The physics in one paragraph</h2>
+  <p>Going as fast as possible means maximising <em>area under the wheel-power curve</em> — i.e. the average power delivered to the road between two shifts. The optimal upshift point is the rpm at which the power available in the <strong>current gear</strong> equals the power that will be available in the <strong>next gear</strong> at the rpm you land on after the shift. For an engine that pulls hard right up to the limiter (turbo, narrow band past peak), that crossover point is at or very near the limiter. For an engine that nosedives after peak power, you'd shift earlier. The HR13 is firmly in the former camp.</p>
+</section>
+
+<section>
+  <h2>Per-gear shift table</h2>
+  <p>Landing rpm = shift rpm × (next gear ratio ÷ current gear ratio). Speeds are theoretical on a typical 13" Avon ZZS (~1.63 m rolling circumference) with 2.79 final.</p>
+  <table>
+    <thead>
+      <tr><th>Shift</th><th>Ratio drop</th><th>Recommended shift rpm</th><th>Landing rpm in new gear</th><th>Approx speed at shift</th><th>Why</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1 → 2</td><td>0.588</td><td><strong>6500</strong></td><td>~3,820</td><td>~28 mph</td><td>Huge gear drop dumps you below the torque peak (5150). Use every rpm.</td></tr>
+      <tr><td>2 → 3</td><td>0.680</td><td><strong>6500</strong></td><td>~4,420</td><td>~47 mph</td><td>Still drops you well below peak power. Pin it to the limiter.</td></tr>
+      <tr><td>3 → 4</td><td>0.783</td><td><strong>6400–6500</strong></td><td>~5,010–5,090</td><td>~68–70 mph</td><td>Lands within ~600 rpm of peak power. Safe to shift a touch early.</td></tr>
+      <tr><td>4 → 5</td><td>0.807</td><td><strong>6400–6500</strong></td><td>~5,160–5,240</td><td>~88–89 mph</td><td>Closest landing to peak power band. Margin to shift early without loss.</td></tr>
+      <tr><td>5 → 6</td><td>0.778</td><td><strong>6400–6500</strong></td><td>~4,980–5,050</td><td>~109–110 mph</td><td>Drops back below torque peak — go to the limiter on the straights.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">⚠️ Don't hit the fuel cut. The GDI6 ECU will cut hard at 6500. Aim for the upshift to <em>complete</em> by ~6500, which means starting the lift around 6300–6400 depending on your shift speed.</p>
+</section>
+
+<section>
+  <h2>Why "shift early to keep the boost up" is wrong here</h2>
+  <p>You'll hear this advice in turbo paddocks. It applies to laggy old turbos with broad torque plateaus and a sharp drop after peak. The HR13 is the opposite — it's a small, modern, quick-spooling turbo engine with a relatively peaky curve and a limiter that's right on top of the power peak. Short-shifting throws away usable rpm in a gear that's already shorter than the next one.</p>
+  <p>The only time you short-shift in this car is <strong>tactical</strong>: braking zone arrives before the limiter (common in 4th/5th on tight circuits), or you want to settle the car mid-corner. Pure straight-line: limiter every time.</p>
+</section>
+
+<section>
+  <h2>Flat shifting — bad idea in this car</h2>
+  <h3>What flat shifting actually is</h3>
+  <p>Holding the throttle pinned while you clutch in, change gear, and clutch out — relying on an ignition cut (or dog engagement on a sequential) to unload the driveline during the change.</p>
+
+  <h3>Why it works on race cars</h3>
+  <ul>
+    <li>Sequential gearboxes use <strong>dog rings</strong>, not synchros — instant engagement under load is by design.</li>
+    <li>A dedicated <strong>flat-shift ECU strategy</strong> cuts ignition for ~50–100 ms to unload the box, then restores torque.</li>
+    <li>Anti-lag / boost-on-overrun keeps the turbo spinning so you don't have to.</li>
+  </ul>
+
+  <h3>Why it's a bad idea in the Academy Caterham</h3>
+  <ul>
+    <li><strong>Synchromesh H-pattern box.</strong> Forcing a gear change at full torque hammers the synchro rings and the dog teeth on the gear hubs. They'll wear, then crunch, then refuse a gear.</li>
+    <li><strong>No factory flat-shift cut.</strong> The Caterham-spec SCS DELTA GDI6 ECU isn't configured for a clutch-switch or throttle-position-based ignition cut on the Academy car. You're loading the gearbox with full crank torque.</li>
+    <li><strong>Stock single-plate clutch.</strong> Slipping it under boost during shifts will glaze it and eat the friction surface fast.</li>
+    <li><strong>Modern small turbo spools quickly.</strong> A clean, brief lift drops boost by maybe 0.3–0.5 bar and recovers within a few tenths — the lap-time saving from flat-shifting is in the low hundredths at best.</li>
+    <li><strong>Academy compliance.</strong> The series is tightly controlled spec. A broken gearbox is a DNF, an expensive rebuild, and potentially scrutineering questions you don't want.</li>
+  </ul>
+
+  <h3>What to do instead</h3>
+  <ol>
+    <li><strong>Quick, decisive lifts.</strong> Throttle off as the clutch goes in, throttle back on as the clutch comes out. Aim for the whole shift inside ~250 ms.</li>
+    <li><strong>Match revs.</strong> Don't dump the clutch onto a mismatched engine speed; let the synchros do less work.</li>
+    <li><strong>Pre-load the lever</strong> against the next gate before lifting. The instant torque drops, the lever slots through.</li>
+    <li><strong>Heel-and-toe on downshifts.</strong> Same principle — unload the driveline, don't shock-load it.</li>
+  </ol>
+  <p class="note">The lap-time delta from "perfect shift technique" vs "flat shift in a non-flat-shift car" is small. The reliability delta is large. Easy choice.</p>
+</section>
+
+<section>
+  <h2>Reference data (from the Academy 2026 Technical Guide)</h2>
+  <ul class="refs">
+    <li>Engine: Caterham-tuned HORSE HR13, 1331 cc turbo</li>
+    <li>Power: 130 BHP @ 5700 rpm</li>
+    <li>Torque: 176 Nm @ 5150 rpm</li>
+    <li>Rev limit: 6500 rpm</li>
+    <li>Gear ratios: 1=5.087, 2=2.991, 3=2.035, 4=1.594, 5=1.286, 6=1.000</li>
+    <li>Final drive: 2.79</li>
+    <li>ECU: SCS DELTA GDI6 (Caterham-specific)</li>
+    <li>Minimum weight with driver: 635 kg</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Not an official Caterham publication. Always defer to the current Academy regulations, your instructor, and Caterham Motorsport (Alex Read / Darren Phillips) for anything that matters.</p>
+</footer>
+
+</main>
+</body>
+</html>
